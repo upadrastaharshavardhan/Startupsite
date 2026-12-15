@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Today's job picks | NEXACORE Academy</title>
+<meta name="description" content="Four hand-picked IT job openings for freshers and experienced candidates, updated every morning. Tap a job to apply. NEXACORE Academy, Draksharama.">
+<link rel="canonical" href="https://nexacoreacademy.in/links">
+<meta name="theme-color" content="#07152E">
+<meta property="og:title" content="Today's job picks | NEXACORE Academy">
+<meta property="og:description" content="Four hand-picked IT job openings, updated every morning. Tap a job to apply.">
+<style>
+:root{--bg:#07152E;--bg2:#0B1D3A;--gold:#D6B46A;--gold2:#F0D69A;--tx:#fff;--tx2:#CBD5E1;--bd:rgba(214,180,106,.25)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--gold2)}
+.w{max-width:520px;margin:0 auto;padding:0 18px 40px}
+header{padding:22px 0 4px;text-align:center}
+.logo{display:inline-block;font-weight:800;letter-spacing:.14em;color:var(--gold2);text-decoration:none;font-size:15px}
+h1{font-size:24px;line-height:1.2;margin:14px 0 4px;text-align:center}
+.sub{color:var(--tx2);margin:0 0 18px;text-align:center;font-size:15px}
+.picks{display:flex;flex-direction:column;gap:12px}
+.card{display:block;background:var(--bg2);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 14px;text-decoration:none;color:var(--tx)}
+.card:active{border-color:var(--gold);background:#0E2447}
+.co{color:var(--gold2);font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.jt{font-size:18px;font-weight:700;line-height:1.3;margin:4px 0 9px}
+.badges{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
+.tag{font-size:12px;padding:3px 9px;border-radius:99px;border:1px solid var(--bd);color:var(--gold2)}
+.tag.fresh{background:rgba(214,180,106,.16);font-weight:700}
+.mt{color:var(--tx2);font-size:14px}
+.dl{color:var(--gold2);font-size:14px;margin-top:3px}
+.go{margin-top:11px;color:var(--gold);font-weight:700;font-size:15px}
+.sec{margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:center;min-height:58px;border-radius:12px;text-decoration:none;font-weight:700;font-size:16px;text-align:center;padding:0 16px}
+.btn-main{background:var(--gold);color:#07152E}
+.btn-ghost{border:1px solid var(--bd);color:var(--gold2);background:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.note{color:var(--tx2);font-size:13px;text-align:center;margin:14px 0 0}
+footer{margin-top:26px;border-top:1px solid var(--bd);padding-top:16px;color:var(--tx2);font-size:12px;text-align:center;line-height:1.6}
+</style></head><body>
+<main class="w">
+<header><a class="logo" href="/">NEXACORE ACADEMY</a></header>
+<h1>Today's job picks</h1>
+<p class="sub">Four openings picked for students. Tap a job to apply.</p>
+<div class="picks" id="picks"><p class="mt">Loading today's picks...</p></div>
+<p class="note" id="note"></p>
+<div class="sec"><a class="btn btn-main" href="/jobs">See all jobs on the board</a></div>
+<div class="grid">
+<a class="btn btn-ghost" href="https://wa.me/917993924499">WhatsApp</a>
+<a class="btn btn-ghost" href="https://www.youtube.com/@nexacore.academy">YouTube</a>
+</div>
+<footer>NEXACORE Academy, Draksharama, Andhra Pradesh.<br>Collected from public job pages. We never charge for these links. Verify before you apply and never pay money to get a job.</footer>
+</main>
+<noscript><p style="text-align:center">Enable JavaScript to see today's picks, or message us on WhatsApp +91 79939 24499.</p></noscript>
+<script>
+(function(){
+var picksBox=document.getElementById("picks"),note=document.getElementById("note");
+function ok(u){return typeof u=="string"&&/^https?:\/\//i.test(u)}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function card(p){
+  var a=el("a","card");a.href=p.applyLink;a.target="_blank";a.rel="noopener noreferrer nofollow";
+  a.appendChild(el("div","co",p.company||""));
+  a.appendChild(el("div","jt",p.title||""));
+  var b=el("div","badges");
+  var t=el("span","tag"+(p.track=="fresher"?" fresh":""),p.track=="fresher"?"Fresher":"Experienced");
+  b.appendChild(t);
+  if(p.location)b.appendChild(el("span","mt",p.location));
+  a.appendChild(b);
+  if(p.deadline)a.appendChild(el("div","dl",p.deadline));
+  a.appendChild(el("div","go","Apply now"));
+  return a;
+}
+function draw(list,msg){
+  picksBox.textContent="";
+  var good=list.filter(function(p){return p&&ok(p.applyLink)&&p.title&&p.company});
+  good.forEach(function(p){picksBox.appendChild(card(p))});
+  if(!good.length){picksBox.appendChild(el("p","mt","Today's picks are being updated. Please check the full board."))}
+  note.textContent=msg||"";
+}
+function fromFeed(d){
+  var jobs=(d&&d.jobs)||[];
+  var fresh=jobs.filter(function(j){return j.fresher}).slice(0,2);
+  var exp=jobs.filter(function(j){return !j.fresher}).slice(0,2);
+  return fresh.concat(exp).map(function(j){return {title:j.title,company:j.company,location:j.location,track:j.fresher?"fresher":"experienced",deadline:"",applyLink:j.applyLink}});
+}
+fetch("/links.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  var picks=(d&&d.picks)||[];
+  if(picks.length){draw(picks,d.updated?"Updated "+d.updated:"");return}
+  throw 0;
+}).catch(function(){
+  fetch("/jobs.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
+    draw(fromFeed(d),"Today's reel picks are being refreshed. These are the newest openings on the board.");
+  }).catch(function(){draw([],"Could not load jobs. Please check the full board or message us on WhatsApp.")});
+});
+})();
+</script></body></html>
