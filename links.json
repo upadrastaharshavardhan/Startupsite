@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "picks": [
     {
-      "title": "Junior Full Stack Engineer (Digital and AI Technology)",
-      "company": "APCRDA",
-      "location": "Amaravati",
+      "title": "SDET (0-1 yr)",
+      "company": "Sony India Software Centre",
+      "location": "Bengaluru",
       "track": "fresher",
-      "deadline": "Last date 28 Dec 2026",
-      "applyLink": "https://jobsii.com/job/apcrda-junior-full-stack-engineer-recruitment-december-2026/"
+      "deadline": "Apply early, first 20 applicants",
+      "applyLink": "https://www.foundit.in/job/sdet-sony-india-software-centre-pvt-ltd-bengaluru-bangalore-70256646"
     },
     {
-      "title": "Developer (2025/2026 batch)",
-      "company": "HCLTech",
-      "location": "Vijayawada",
+      "title": "Associate Data Engineer (0-1 yr)",
+      "company": "TransUnion",
+      "location": "Pune",
       "track": "fresher",
-      "deadline": "Open till 14 Mar 2027",
-      "applyLink": "https://www.talentd.in/jobs/hcltech-is-hiring-developer-in-vijayawada-apply-now"
+      "deadline": "No last date listed",
+      "applyLink": "https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Associate-Data-Engineer_19043015"
     },
     {
-      "title": "Senior Associate - AI Testing (Playwright, 4-7 yrs)",
-      "company": "PwC",
+      "title": "Custom Software Engineer - Playwright Test Automation Lead (5-10 yrs)",
+      "company": "Accenture",
       "location": "Bengaluru",
       "track": "experienced",
-      "deadline": "Last date 25 Dec 2026",
-      "applyLink": "https://careersat.tech/jobs/pwc-senior-associate-ai-testing-playwright"
+      "deadline": "No last date listed",
+      "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5942022-S2077483_en"
     },
     {
-      "title": "AI/ML Engineer (GenAI, RAG, MCP, Agentic)",
-      "company": "UnitedHealth Group",
-      "location": "Hyderabad",
+      "title": "Senior Software QA Engineer (API automation, AI/LLM tooling)",
+      "company": "Qualys",
+      "location": "Pune",
       "track": "experienced",
       "deadline": "No last date listed",
-      "applyLink": "https://careers.unitedhealthgroup.com/job/hyderabad/ai-ml-engineer/34088/104617377712"
+      "applyLink": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Senior-Software-QA-Engineer_R0005400-1"
     }
   ]
 }
