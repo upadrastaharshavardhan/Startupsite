@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Today's job picks | NEXACORE Academy</title>
-<meta name="description" content="Four hand-picked IT job openings for freshers and experienced candidates, updated every morning. Tap a job to apply. NEXACORE Academy, Draksharama.">
+<meta name="description" content="Four hand-picked IT job openings for freshers and experienced candidates, updated every morning, plus every job from the last two weeks of reels. NEXACORE Academy, Draksharama.">
 <link rel="canonical" href="https://nexacoreacademy.in/links">
 <meta name="theme-color" content="#07152E">
 <meta property="og:title" content="Today's job picks | NEXACORE Academy">
@@ -35,6 +35,18 @@ h1{font-size:24px;line-height:1.2;margin:14px 0 4px;text-align:center}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
 .note{color:var(--tx2);font-size:13px;text-align:center;margin:14px 0 0}
 footer{margin-top:26px;border-top:1px solid var(--bd);padding-top:16px;color:var(--tx2);font-size:12px;text-align:center;line-height:1.6}
+.recent{margin-top:30px;border-top:1px solid var(--bd);padding-top:20px}
+.recent h2{font-size:18px;margin:0 0 4px}
+.recent .sub2{color:var(--tx2);font-size:14px;margin:0 0 12px}
+#q{width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--bd);background:var(--bg2);color:var(--tx);font-size:16px;font-family:inherit}
+#q::placeholder{color:#8FA3BF}
+.rday{font-size:12px;color:var(--tx2);text-transform:uppercase;letter-spacing:.08em;margin:16px 0 4px}
+.rrow{display:block;padding:12px 13px;border:1px solid var(--bd);border-radius:10px;margin:8px 0;text-decoration:none;color:var(--tx);min-height:56px}
+.rrow:active{border-color:var(--gold);background:#0E2447}
+.rco{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold2)}
+.rt{display:block;font-size:15px;font-weight:600;line-height:1.3;margin:2px 0 3px}
+.rm{display:block;font-size:13px;color:var(--tx2)}
+.more{margin-top:12px;width:100%}
 </style></head><body>
 <main class="w">
 <header><a class="logo" href="/">NEXACORE ACADEMY</a></header>
@@ -47,6 +59,16 @@ footer{margin-top:26px;border-top:1px solid var(--bd);padding-top:16px;color:var
 <a class="btn btn-ghost" href="https://wa.me/917993924499">WhatsApp</a>
 <a class="btn btn-ghost" href="https://www.youtube.com/@nexacore.academy">YouTube</a>
 </div>
+
+<section class="recent" aria-labelledby="rtitle">
+<h2 id="rtitle">Recent reel jobs</h2>
+<p class="sub2">Every job that has been in a reel over the last two weeks and is still open. Links re-checked <span id="chk">daily</span>; closed roles are removed.</p>
+<input id="q" type="search" placeholder="Search company, role or city" autocomplete="off" aria-label="Search recent reel jobs">
+<p class="note" id="rcount" style="text-align:left;margin:10px 0 0"></p>
+<div id="rlist"></div>
+<button class="btn btn-ghost more" id="more" hidden>Show all</button>
+</section>
+
 <footer>NEXACORE Academy, Draksharama, Andhra Pradesh.<br>Collected from public job pages. We never charge for these links. Verify before you apply and never pay money to get a job.</footer>
 </main>
 <noscript><p style="text-align:center">Enable JavaScript to see today's picks, or message us on WhatsApp +91 79939 24499.</p></noscript>
@@ -55,13 +77,13 @@ footer{margin-top:26px;border-top:1px solid var(--bd);padding-top:16px;color:var
 var picksBox=document.getElementById("picks"),note=document.getElementById("note");
 function ok(u){return typeof u=="string"&&/^https?:\/\//i.test(u)}
 function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shortDate(iso){if(!iso)return "";var p=iso.split("-");var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];return p[2]?parseInt(p[2],10)+" "+m[parseInt(p[1],10)-1]:"".concat(iso)}
 function card(p){
   var a=el("a","card");a.href=p.applyLink;a.target="_blank";a.rel="noopener noreferrer nofollow";
   a.appendChild(el("div","co",p.company||""));
   a.appendChild(el("div","jt",p.title||""));
   var b=el("div","badges");
-  var t=el("span","tag"+(p.track=="fresher"?" fresh":""),p.track=="fresher"?"Fresher":"Experienced");
-  b.appendChild(t);
+  b.appendChild(el("span","tag"+(p.track=="fresher"?" fresh":""),p.track=="fresher"?"Fresher":"Experienced"));
   if(p.location)b.appendChild(el("span","mt",p.location));
   a.appendChild(b);
   if(p.deadline)a.appendChild(el("div","dl",p.deadline));
@@ -89,6 +111,45 @@ fetch("/links.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return
   fetch("/jobs.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
     draw(fromFeed(d),"Today's reel picks are being refreshed. These are the newest openings on the board.");
   }).catch(function(){draw([],"Could not load jobs. Please check the full board or message us on WhatsApp.")});
+});
+
+var ALL=[],shown=8,q=document.getElementById("q"),listBox=document.getElementById("rlist"),moreBtn=document.getElementById("more"),rcount=document.getElementById("rcount"),chk=document.getElementById("chk");
+function rrow(e){
+  var a=el("a","rrow");a.href=e.applyLink;a.target="_blank";a.rel="noopener noreferrer nofollow";
+  a.appendChild(el("span","rco",e.company||""));
+  a.appendChild(el("span","rt",e.title||""));
+  var bits=[];
+  if(e.location)bits.push(e.location);
+  bits.push(e.track=="fresher"?"Fresher":"Experienced");
+  if(e.dateUsed)bits.push("Reel "+shortDate(e.dateUsed));
+  a.appendChild(el("span","rm",bits.join(" · ")));
+  return a;
+}
+function render(){
+  var term=(q.value||"").trim().toLowerCase();
+  var rows=ALL.filter(function(e){
+    if(!term)return true;
+    return ((e.company||"")+" "+(e.title||"")+" "+(e.location||"")).toLowerCase().indexOf(term)>=0;
+  });
+  listBox.textContent="";
+  var limit=(term||shown>=rows.length)?rows.length:shown;
+  var lastDay=null;
+  rows.slice(0,limit).forEach(function(e){
+    if(e.dateUsed!==lastDay){lastDay=e.dateUsed;listBox.appendChild(el("div","rday","Reel "+shortDate(e.dateUsed)))}
+    listBox.appendChild(rrow(e));
+  });
+  if(!rows.length){listBox.appendChild(el("p","mt",term?"No reel job matches that. Try the company or city name.":"Reel jobs will appear here as they run."))}
+  rcount.textContent=rows.length?(rows.length+(rows.length===1?" job":" jobs")+(term?" matching":"")):"";
+  if(rows.length>shown&&!term){moreBtn.hidden=false;moreBtn.textContent="Show all "+rows.length}else{moreBtn.hidden=true}
+}
+moreBtn.addEventListener("click",function(){shown=999;render()});
+q.addEventListener("input",render);
+fetch("/reels.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+  ALL=(d&&d.entries||[]).filter(function(e){return e&&ok(e.applyLink)&&e.company&&e.title});
+  if(d&&d.checked)chk.textContent=d.checked;
+  render();
+}).catch(function(){
+  document.querySelector(".recent").hidden=true;
 });
 })();
 </script></body></html>
