@@ -1,6 +1,226 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "jobs": [
+  {
+   "title": "Software Development Engineer Internship (145 openings)",
+   "company": "Innovynex Solutions",
+   "location": "Guntur",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://unstop.com/internships/software-development-engineer-internship-innovynex-solutions-private-limited-1844598",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Full Stack Developer (Fresher, walk-in 21-23 Dec)",
+   "company": "Dharani Info Technologies",
+   "location": "Guntur",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://jobviareferral.com/%f0%9f%9a%80-full-stack-developer-jobs-for-freshers-at-dharani-info-technologies-dit-walk-in-drive-2026/",
+   "datePosted": "2026-12-17",
+   "walkIn": true,
+   "fresher": true
+  },
+  {
+   "title": "Software Development Engineer in Test (0-1 yr)",
+   "company": "Align Technology",
+   "location": "Hyderabad",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/software-development-engineer-in-test-align-technology-hyderabad-secunderabad-telangana-70295381",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Engineer (0-1 yr)",
+   "company": "Aon",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://www.foundit.in/job/software-engineer-aon-bengaluru-bangalore-70253655",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Engineer I (Fresher)",
+   "company": "Woundtech",
+   "location": "Hyderabad",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://useastra.in/jobs/woundtech-software-engineer-i-31001",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Engineer (0-1 yr)",
+   "company": "Varicash",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://devsunite.com/jobs/varicash-software-engineer-bengaluru-east-dec2026-fb3233",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Junior Software Developer (0-1 yr)",
+   "company": "ReliaQuest",
+   "location": "Pune",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://www.joblaggayi.in/jobs/junior-software-developer-55fcc2",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Engineer (0-1 yr)",
+   "company": "TAC Security",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-engineer-tac-security-bengaluru-bangalore-70258238",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Specialist (0-1 yr)",
+   "company": "Capco",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-specialist-capco-bengaluru-bangalore-70083134",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Automation Intern (0-1 yr)",
+   "company": "FinAcPlus",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/qa-automation-intern-finacplus-bengaluru-bangalore-70256123",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "AI Engineer - GenAI and Accelerators (3-5 yrs)",
+   "company": "Sigmoid",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "AI and ML",
+   "applyLink": "https://job-boards.greenhouse.io/sigmoid/jobs/8970313002",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI/ML Engineer - Full Stack LLM Development (2-5 yrs)",
+   "company": "Accenture",
+   "location": "Hyderabad",
+   "roleType": "On-site",
+   "category": "AI and ML",
+   "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5816142-S2079145_en",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "GenAI Engineer - Agentic AI and RAG (3-5 yrs)",
+   "company": "yminds.ai",
+   "location": "Bengaluru",
+   "roleType": "Hybrid",
+   "category": "AI and ML",
+   "applyLink": "https://www.foundit.in/job/genai-engineer-agentic-ai-rag-3-6-years-hybrid-yminds-ai-bengaluru-bangalore-70278322",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI Engineer, Associate (3-5 yrs)",
+   "company": "Opella Healthcare",
+   "location": "Hyderabad",
+   "roleType": "Hybrid",
+   "category": "AI and ML",
+   "applyLink": "https://abekus.ai/job/ai-engineer-associate-91e8e68d",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Generative AI Engineer (2-5 yrs)",
+   "company": "Techolution",
+   "location": "Hyderabad",
+   "roleType": "On-site",
+   "category": "AI and ML",
+   "applyLink": "https://www.jobaaj.com/job/techolution-generative-ai-engineer-hyderabad-secunderabad-telangana-telangana-2-to-5-years-2294113",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI Engineer (3-5 yrs)",
+   "company": "Motiveminds Consulting",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "AI and ML",
+   "applyLink": "https://emploive.com/jobs/10567723/ai-engineer-motiveminds-consulting-pvt-ltd",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "QA Automation Engineer (3-5 yrs)",
+   "company": "Zensar Technologies",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.founditgulf.com/job/quality-assurance-automation-engineer-zensar-technologies-bengaluru-bangalore-70117548",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Automation Test Engineers (3-5 yrs)",
+   "company": "quantumcommit",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/we-re-hiring-automation-test-engineers-quantumcommit-bengaluru-bangalore-70297750",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Test Automation Engineer (Offshore)",
+   "company": "Allwyn Corporation",
+   "location": "Bengaluru",
+   "roleType": "Hybrid",
+   "category": "QA and testing",
+   "applyLink": "https://jobs.ashbyhq.com/allwyn-corp/5ea73dc1-eb5b-4db7-957b-c040a9e4c20a",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "System Software Engineer - QA, Python and PyTest",
+   "company": "Hewlett Packard Enterprise",
+   "location": "Bengaluru",
+   "roleType": "Hybrid",
+   "category": "QA and testing",
+   "applyLink": "https://builtin.com/job/system-software-engineer/13366324",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
+  },
   {
    "title": "Software Developer Engineer (0-2 yrs)",
    "company": "Oracle",
@@ -695,105 +915,6 @@
    "fresher": true
   },
   {
-   "title": "Graduate Engineer Trainee - Software",
-   "company": "HCLTech",
-   "location": "India",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://fresherjobss.com/job/1182/graduate-engineer-trainee-software",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Graduate Engineer Trainee",
-   "company": "Zensar Technologies",
-   "location": "Pune",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://myinternships.in/jobs/zensar-technologies-is-hiring-graduate-engineer-trainee-pune-805fec",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Graduate Trainee (Data Engineering)",
-   "company": "Calix",
-   "location": "Bengaluru",
-   "roleType": "Hybrid",
-   "category": "Data",
-   "applyLink": "https://jobfound.org/job/calix-is-hiring-for-graduate-trainee-bangalore-hybrid-india-11-december-2026",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Data Engineer (Cloud Infrastructure, Fresher)",
-   "company": "Oracle",
-   "location": "India",
-   "roleType": "Remote",
-   "category": "Data",
-   "applyLink": "https://fresherjobss.com/job/1555/data-engineer-cloud-infrastructure-fresher",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Tech Assistant Intern (Data Engineering and DevOps)",
-   "company": "Springer Capital",
-   "location": "India",
-   "roleType": "Remote",
-   "category": "DevOps and cloud",
-   "applyLink": "https://cutshort.io/job/Tech-Assistant-Intern-Data-Engineering-DevOps-Remote-Springer-Capital-2ao242HR",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Data Engineer - Data Platforms AWS (0-1 yr)",
-   "company": "IBM",
-   "location": "Chennai",
-   "roleType": "On-site",
-   "category": "Data",
-   "applyLink": "https://www.foundit.in/job/data-engineer-data-platforms-aws-ibm-chennai-70260167",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Data Developer (0-1 yr)",
-   "company": "Barclays",
-   "location": "Pune",
-   "roleType": "On-site",
-   "category": "Data",
-   "applyLink": "https://www.foundit.in/job/data-developer-barclays-pune-70240527",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Data Engineer - AWS Cloud Engineer (0-1 yr)",
-   "company": "Barclays",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Data",
-   "applyLink": "https://www.foundit.in/job/data-engineer-aws-cloud-engineer-barclays-bengaluru-bangalore-70259862",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Data Engineer Intern (0-1 yr)",
-   "company": "techfolks ai",
-   "location": "India",
-   "roleType": "Remote",
-   "category": "Data",
-   "applyLink": "https://www.foundit.in/job/data-engineer-intern-fresher-techfolks-ai-india-70267996",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
    "title": "Software Engineer in Test (1-3 yrs)",
    "company": "Headout",
    "location": "Bengaluru",
@@ -803,6 +924,17 @@
    "datePosted": "2026-12-13",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "Graduate Engineer Trainee - Software",
+   "company": "HCLTech",
+   "location": "India",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://fresherjobss.com/job/1182/graduate-engineer-trainee-software",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "SDET (Selenium, Playwright, Cucumber)",
@@ -816,6 +948,17 @@
    "fresher": false
   },
   {
+   "title": "Graduate Engineer Trainee",
+   "company": "Zensar Technologies",
+   "location": "Pune",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://myinternships.in/jobs/zensar-technologies-is-hiring-graduate-engineer-trainee-pune-805fec",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "Senior Engineer, Quality Engineering (Playwright, AI tooling)",
    "company": "Code and Theory",
    "location": "Bengaluru",
@@ -825,6 +968,17 @@
    "datePosted": "2026-12-13",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "Graduate Trainee (Data Engineering)",
+   "company": "Calix",
+   "location": "Bengaluru",
+   "roleType": "Hybrid",
+   "category": "Data",
+   "applyLink": "https://jobfound.org/job/calix-is-hiring-for-graduate-trainee-bangalore-hybrid-india-11-december-2026",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "Senior Automation Engineer (Cypress/Playwright, 6+ yrs)",
@@ -838,6 +992,17 @@
    "fresher": false
   },
   {
+   "title": "Data Engineer (Cloud Infrastructure, Fresher)",
+   "company": "Oracle",
+   "location": "India",
+   "roleType": "Remote",
+   "category": "Data",
+   "applyLink": "https://fresherjobss.com/job/1555/data-engineer-cloud-infrastructure-fresher",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "Senior SDET - Automation with AI (6-10 yrs)",
    "company": "Srijan Technologies",
    "location": "India",
@@ -847,6 +1012,17 @@
    "datePosted": "2026-12-13",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "Tech Assistant Intern (Data Engineering and DevOps)",
+   "company": "Springer Capital",
+   "location": "India",
+   "roleType": "Remote",
+   "category": "DevOps and cloud",
+   "applyLink": "https://cutshort.io/job/Tech-Assistant-Intern-Data-Engineering-DevOps-Remote-Springer-Capital-2ao242HR",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "Senior QA Engineer (Manual and Automation, Cypress)",
@@ -860,6 +1036,17 @@
    "fresher": false
   },
   {
+   "title": "Data Engineer - Data Platforms AWS (0-1 yr)",
+   "company": "IBM",
+   "location": "Chennai",
+   "roleType": "On-site",
+   "category": "Data",
+   "applyLink": "https://www.foundit.in/job/data-engineer-data-platforms-aws-ibm-chennai-70260167",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "Senior Test Automation Engineer, Assistant Vice President",
    "company": "Citi",
    "location": "Pune",
@@ -869,6 +1056,17 @@
    "datePosted": "2026-12-13",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "Data Developer (0-1 yr)",
+   "company": "Barclays",
+   "location": "Pune",
+   "roleType": "On-site",
+   "category": "Data",
+   "applyLink": "https://www.foundit.in/job/data-developer-barclays-pune-70240527",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "GenAI Engineer (LLM fine-tuning, RAG, agentic)",
@@ -882,6 +1080,17 @@
    "fresher": false
   },
   {
+   "title": "Data Engineer - AWS Cloud Engineer (0-1 yr)",
+   "company": "Barclays",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "Data",
+   "applyLink": "https://www.foundit.in/job/data-engineer-aws-cloud-engineer-barclays-bengaluru-bangalore-70259862",
+   "datePosted": "2026-12-13",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "Senior Platform Engineer - Cloud Foundations (AWS, Terraform)",
    "company": "Synechron",
    "location": "Bengaluru",
@@ -889,215 +1098,6 @@
    "category": "DevOps and cloud",
    "applyLink": "https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/Senior-Platform-Engineer_JR1045043-1",
    "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Platform Engineer - AWS DevOps SRE (6-11 yrs)",
-   "company": "LTM",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "DevOps and cloud",
-   "applyLink": "https://www.foundit.in/job/platform-engineer-aws-devops-sre-ltm-hyderabad-secunderabad-telangana-69919121",
-   "datePosted": "2026-12-13",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Software Engineer (Fresher, 0-2 yrs)",
-   "company": "Dentsu",
-   "location": "Visakhapatnam",
-   "roleType": "Hybrid",
-   "category": "Software",
-   "applyLink": "https://myinternships.in/jobs/dentsu-india-software-engineer-fresher-visakhapatnam-8268bb",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "QA Automation Engineer - Playwright",
-   "company": "Synechron",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://synechron.wd1.myworkdayjobs.com/en-US/SynechronCareers/job/QA-automation-engineer---Playwright_JR1046892",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Campus Beginner (2025/2026 batch)",
-   "company": "HCLTech",
-   "location": "Vijayawada",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://www.talentd.in/jobs/hcltech-hiring-campus-beginner-in-vijayawada-apply-now",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Senior Software Engineer, Test (SDET)",
-   "company": "Veeam",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://builtin.com/job/senior-software-engineer-test/13189561",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Junior Software Developer (Internship)",
-   "company": "ReHirers",
-   "location": "Visakhapatnam",
-   "roleType": "Remote",
-   "category": "Software",
-   "applyLink": "https://rehirers.com/jobs/junior-software-developer-visakhapatnam",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Senior Engineer, Test Automation (API, C#)",
-   "company": "Baxter",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://jobs.baxter.com/en/job/bengaluru/senior-engineer-test-automation-api-testing/152/104200573856",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Trainee Software Developer (up to 2 yrs)",
-   "company": "OneFresher",
-   "location": "Visakhapatnam",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://onefresher.com/jobs/trainee-software-developer-visakhapatnam",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Gen AI SDET - Senior Engineer",
-   "company": "Iris Software",
-   "location": "Noida",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://careers.irissoftware.com/job/Noida-Gen-AI-SDET-Senior-Engineer-UP/62063944/",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Junior Software Developer (up to 2 yrs)",
-   "company": "Interveiw",
-   "location": "Vijayawada",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://interveiw.com/jobs/junior-software-developer-vijayawada",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Senior QA Automation Engineer and SDET",
-   "company": "Logile",
-   "location": "Bhubaneswar",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://alion.io/job/logile-senior-qa-automation-engineer-and-sdet",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Software Engineer (Off Campus 2026)",
-   "company": "Qualys",
-   "location": "Pune",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://studentjobfind.com/job/qualys-software-engineer-off-campus-pune-2026",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Senior QA Automation Engineer (API, 4-8 yrs)",
-   "company": "Birlasoft",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://jeevikaindia.com/jobs.php?job=JEV26128D32273410",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Software Engineer (Graduate Program, 2026 batch)",
-   "company": "S&P Global",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://offcampusjobs4u.com/sp-global-off-campus-drive-2026-software-engineer-graduate-program/",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Senior DevOps Engineer (AWS, EKS, Terraform)",
-   "company": "Notify (Thomson Reuters)",
-   "location": "Hyderabad",
-   "roleType": "Hybrid",
-   "category": "DevOps and cloud",
-   "applyLink": "https://notify.careers/postings/ecd96f4c-212a-4f1d-bf2c-aa933885fa9e",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Technology Apprentice (2026 batch)",
-   "company": "Northern Trust",
-   "location": "Pune",
-   "roleType": "On-site",
-   "category": "Support",
-   "applyLink": "https://offcampusjobs4u.com/northern-trust-off-campus-drive-2026-technology-apprentice/",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "AWS DevOps Engineer (6-9 yrs)",
-   "company": "Capgemini",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "DevOps and cloud",
-   "applyLink": "https://careers.capgemini.com/job/Bangalore-AWS-Devops-Engineer/1399296633/",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Software Engineer Trainee (2025/2026 batch)",
-   "company": "Cisco",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://joinsaarthi.com/drives/9408413c-e5c4-4691-8b7f-fe0bf7aaa8ed",
-   "datePosted": "2026-12-12",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "LMTS - Lead AI/ML Engineer (LLM Post-Training)",
-   "company": "Salesforce",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "AI and ML",
-   "applyLink": "https://www.salesforce.com/company/careers/jobs/JR368314/lmts-lead-aiml-engineer-llm-post-training/",
-   "datePosted": "2026-12-12",
    "walkIn": false,
    "fresher": false
   }
