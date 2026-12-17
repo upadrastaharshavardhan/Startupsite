@@ -1,6 +1,42 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "entries": [
+    {
+      "title": "Software Developer Engineer (0-2 yrs)",
+      "company": "Oracle",
+      "location": "Bengaluru",
+      "track": "fresher",
+      "deadline": "No last date listed",
+      "applyLink": "https://careers.oracle.com/en/sites/jobsearch/job/352946/",
+      "dateUsed": "2026-12-17"
+    },
+    {
+      "title": "SDET - Java Selenium Automation Testing (0-1 yr)",
+      "company": "Capgemini",
+      "location": "Hyderabad",
+      "track": "fresher",
+      "deadline": "No last date listed",
+      "applyLink": "https://www.foundit.in/job/sdet-java-selenium-automation-testing-capgemini-hyderabad-secunderabad-telangana-70044418",
+      "dateUsed": "2026-12-17"
+    },
+    {
+      "title": "Software Engineer II, In Test (SDET, 3-5 yrs)",
+      "company": "Mitratech",
+      "location": "India",
+      "track": "experienced",
+      "deadline": "No last date listed",
+      "applyLink": "https://job-boards.greenhouse.io/mitratech/jobs/8403222",
+      "dateUsed": "2026-12-17"
+    },
+    {
+      "title": "AI Platform Engineering Specialist (3-6 yrs)",
+      "company": "SAP",
+      "location": "Bengaluru",
+      "track": "experienced",
+      "deadline": "No last date listed",
+      "applyLink": "https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000165223584",
+      "dateUsed": "2026-12-17"
+    },
     {
       "dateUsed": "2026-12-16",
       "title": "SDET (0-1 yr)",
