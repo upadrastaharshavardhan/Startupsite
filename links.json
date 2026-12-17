@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "picks": [
     {
-      "title": "SDET (0-1 yr)",
-      "company": "Sony India Software Centre",
+      "title": "Software Developer Engineer (0-2 yrs)",
+      "company": "Oracle",
       "location": "Bengaluru",
       "track": "fresher",
-      "deadline": "Apply early, first 20 applicants",
-      "applyLink": "https://www.foundit.in/job/sdet-sony-india-software-centre-pvt-ltd-bengaluru-bangalore-70256646"
+      "deadline": "No last date listed",
+      "applyLink": "https://careers.oracle.com/en/sites/jobsearch/job/352946/"
     },
     {
-      "title": "Associate Data Engineer (0-1 yr)",
-      "company": "TransUnion",
-      "location": "Pune",
+      "title": "SDET - Java Selenium Automation Testing (0-1 yr)",
+      "company": "Capgemini",
+      "location": "Hyderabad",
       "track": "fresher",
       "deadline": "No last date listed",
-      "applyLink": "https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Associate-Data-Engineer_19043015"
+      "applyLink": "https://www.foundit.in/job/sdet-java-selenium-automation-testing-capgemini-hyderabad-secunderabad-telangana-70044418"
     },
     {
-      "title": "Custom Software Engineer - Playwright Test Automation Lead (5-10 yrs)",
-      "company": "Accenture",
+      "title": "Software Engineer II, In Test (SDET, 3-5 yrs)",
+      "company": "Mitratech",
+      "location": "India",
+      "track": "experienced",
+      "deadline": "No last date listed",
+      "applyLink": "https://job-boards.greenhouse.io/mitratech/jobs/8403222"
+    },
+    {
+      "title": "AI Platform Engineering Specialist (3-6 yrs)",
+      "company": "SAP",
       "location": "Bengaluru",
       "track": "experienced",
       "deadline": "No last date listed",
-      "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5942022-S2077483_en"
-    },
-    {
-      "title": "Senior Software QA Engineer (API automation, AI/LLM tooling)",
-      "company": "Qualys",
-      "location": "Pune",
-      "track": "experienced",
-      "deadline": "No last date listed",
-      "applyLink": "https://qualys.wd5.myworkdayjobs.com/en-US/Careers/job/Senior-Software-QA-Engineer_R0005400-1"
+      "applyLink": "https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000165223584"
     }
   ]
 }
