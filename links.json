@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-19",
-  "picks": [
-    {
-      "title": "Software Engineer - Trainee",
-      "company": "Vivify Healthcare",
-      "location": "Visakhapatnam",
-      "track": "fresher",
-      "deadline": "No last date listed",
-      "applyLink": "https://jobs.smartrecruiters.com/VivifyHealthcarePvtLtd/744000062986529-software-engineer-trainee"
-    },
-    {
-      "title": "Software Test Engineer (Fresher, 0-1 yr)",
-      "company": "FirstHyre AI",
-      "location": "Hyderabad",
-      "track": "fresher",
-      "deadline": "No last date listed",
-      "applyLink": "https://ats.sphinxhireai.com/careers/firsthyreai/jobs/3-software-test-engineer-fresher"
-    },
-    {
-      "title": "SDET-II (3+ yrs)",
-      "company": "Prismforce",
-      "location": "Bengaluru",
-      "track": "experienced",
-      "deadline": "No last date listed",
-      "applyLink": "https://builtin.com/job/sdet-ii/13338403"
-    },
-    {
-      "title": "AI Engineer (2-5 yrs)",
-      "company": "KeyValue Software Systems",
-      "location": "Kochi",
-      "track": "experienced",
-      "deadline": "No last date listed",
-      "applyLink": "https://keyvalue.zohorecruit.in/jobs/Careers/144720000000395137/AI-Engineer"
-    }
-  ]
+ "updated": "2026-12-20",
+ "picks": [
+  {
+   "title": "QA Trainee (Fresher)",
+   "company": "EOV Digital",
+   "location": "Pune (Baner)",
+   "track": "fresher",
+   "deadline": "No last date listed",
+   "applyLink": "https://eovdigital.keka.com/careers/jobdetails/172241"
+  },
+  {
+   "title": "Jr. QA Automation (API) - 1-3 yrs",
+   "company": "Zimperium",
+   "location": "Bangalore (Remote)",
+   "track": "fresher",
+   "deadline": "No last date listed",
+   "applyLink": "https://jobs.lever.co/zimperium/aa5febcf-51f0-40c2-81e3-a86ab39fef82"
+  },
+  {
+   "title": "QA - SDET (3-4 yrs)",
+   "company": "10decoders",
+   "location": "Bengaluru",
+   "track": "experienced",
+   "deadline": "No last date listed",
+   "applyLink": "https://10decoders.keka.com/careers/jobdetails/150010"
+  },
+  {
+   "title": "QE Engineer (3+ yrs)",
+   "company": "Omnidian",
+   "location": "Bengaluru (Hybrid)",
+   "track": "experienced",
+   "deadline": "No last date listed",
+   "applyLink": "https://jobs.lever.co/omnidian/4c98d369-2cc4-41e9-b002-094f45e04249"
+  }
+ ]
 }
