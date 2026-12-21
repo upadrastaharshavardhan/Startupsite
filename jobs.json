@@ -2,17 +2,6 @@
  "updated": "2026-12-21",
  "jobs": [
   {
-   "title": "QA Tester (0-1 yr)",
-   "company": "upcar.ai",
-   "location": "Hyderabad",
-   "roleType": "Unspecified",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/quality-assurance-tester-upcar-ai-hyderabad-secunderabad-telangana-70319704",
-   "datePosted": "2026-12-21",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
    "title": "QA Test Engineer I (Fresher, 0-2 yrs)",
    "company": "Wadhwani AI",
    "location": "Delhi",
@@ -893,17 +882,6 @@
    "fresher": false
   },
   {
-   "title": "Software Engineer I (Fresher)",
-   "company": "Woundtech",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://useastra.in/jobs/woundtech-software-engineer-i-31001",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
    "title": "GenAI Engineer - Agentic AI and RAG (3-5 yrs)",
    "company": "yminds.ai",
    "location": "Bengaluru",
@@ -913,17 +891,6 @@
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": false
-  },
-  {
-   "title": "Software Engineer (0-1 yr)",
-   "company": "Varicash",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://devsunite.com/jobs/varicash-software-engineer-bengaluru-east-dec2026-fb3233",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
   },
   {
    "title": "Automation Test Engineers (3-5 yrs)",
@@ -937,17 +904,6 @@
    "fresher": false
   },
   {
-   "title": "QA Engineer (0-1 yr)",
-   "company": "TAC Security",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/quality-assurance-engineer-tac-security-bengaluru-bangalore-70258238",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
    "title": "QA Automation Engineer (3-5 yrs)",
    "company": "Zensar Technologies",
    "location": "Bengaluru",
@@ -959,12 +915,23 @@
    "fresher": false
   },
   {
-   "title": "Junior Software Developer (0-1 yr)",
-   "company": "ReliaQuest",
-   "location": "Pune",
+   "title": "Software Engineer I (Fresher)",
+   "company": "Woundtech",
+   "location": "Hyderabad",
    "roleType": "On-site",
    "category": "Software",
-   "applyLink": "https://www.joblaggayi.in/jobs/junior-software-developer-55fcc2",
+   "applyLink": "https://useastra.in/jobs/woundtech-software-engineer-i-31001",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Engineer (0-1 yr)",
+   "company": "Varicash",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://devsunite.com/jobs/varicash-software-engineer-bengaluru-east-dec2026-fb3233",
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": true
@@ -981,12 +948,12 @@
    "fresher": false
   },
   {
-   "title": "Software Development Engineer Internship (145 openings)",
-   "company": "Innovynex Solutions",
-   "location": "Guntur",
+   "title": "QA Engineer (0-1 yr)",
+   "company": "TAC Security",
+   "location": "Bengaluru",
    "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://unstop.com/internships/software-development-engineer-internship-innovynex-solutions-private-limited-1844598",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-engineer-tac-security-bengaluru-bangalore-70258238",
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": true
@@ -1003,12 +970,12 @@
    "fresher": false
   },
   {
-   "title": "QA Automation Intern (0-1 yr)",
-   "company": "FinAcPlus",
-   "location": "Bengaluru",
+   "title": "Junior Software Developer (0-1 yr)",
+   "company": "ReliaQuest",
+   "location": "Pune",
    "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/qa-automation-intern-finacplus-bengaluru-bangalore-70256123",
+   "category": "Software",
+   "applyLink": "https://www.joblaggayi.in/jobs/junior-software-developer-55fcc2",
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": true
@@ -1025,17 +992,6 @@
    "fresher": false
   },
   {
-   "title": "Full Stack Developer (Fresher, walk-in 21-23 Dec)",
-   "company": "Dharani Info Technologies",
-   "location": "Guntur",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://jobviareferral.com/%f0%9f%9a%80-full-stack-developer-jobs-for-freshers-at-dharani-info-technologies-dit-walk-in-drive-2026/",
-   "datePosted": "2026-12-17",
-   "walkIn": true,
-   "fresher": true
-  },
-  {
    "title": "AI Engineer (3-5 yrs)",
    "company": "Motiveminds Consulting",
    "location": "Bengaluru",
@@ -1047,12 +1003,12 @@
    "fresher": false
   },
   {
-   "title": "QA Specialist (0-1 yr)",
-   "company": "Capco",
-   "location": "Bengaluru",
+   "title": "Software Development Engineer Internship (145 openings)",
+   "company": "Innovynex Solutions",
+   "location": "Guntur",
    "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/quality-assurance-specialist-capco-bengaluru-bangalore-70083134",
+   "category": "Software",
+   "applyLink": "https://unstop.com/internships/software-development-engineer-internship-innovynex-solutions-private-limited-1844598",
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": true
@@ -1067,6 +1023,39 @@
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "QA Automation Intern (0-1 yr)",
+   "company": "FinAcPlus",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/qa-automation-intern-finacplus-bengaluru-bangalore-70256123",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Full Stack Developer (Fresher, walk-in 21-23 Dec)",
+   "company": "Dharani Info Technologies",
+   "location": "Guntur",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://jobviareferral.com/%f0%9f%9a%80-full-stack-developer-jobs-for-freshers-at-dharani-info-technologies-dit-walk-in-drive-2026/",
+   "datePosted": "2026-12-17",
+   "walkIn": true,
+   "fresher": true
+  },
+  {
+   "title": "QA Specialist (0-1 yr)",
+   "company": "Capco",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-specialist-capco-bengaluru-bangalore-70083134",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "Software Engineer (0-1 yr)",
@@ -1100,6 +1089,17 @@
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": true
+  },
+  {
+   "title": "AI/ML Engineer - Full Stack LLM Development (2-5 yrs)",
+   "company": "Accenture",
+   "location": "Hyderabad",
+   "roleType": "On-site",
+   "category": "AI and ML",
+   "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5816142-S2079145_en",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": false
   }
  ]
 }
