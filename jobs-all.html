@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>All job openings from the last 14 days | NEXACORE Academy</title>
+<meta name="description" content="Every IT job opening NEXACORE Academy has listed in the last 14 days: QA, software, AI/ML and DevOps roles for freshers and experienced candidates. Filter by track, recency and location. Verify before you apply.">
+<link rel="canonical" href="https://nexacoreacademy.in/jobs-all">
+<meta name="theme-color" content="#07152E">
+<style>
+:root{--bg:#07152E;--bg2:#0B1D3A;--gold:#D6B46A;--gold2:#F0D69A;--tx:#fff;--tx2:#CBD5E1;--bd:rgba(214,180,106,.25)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold2)}.w{max-width:860px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--bd);background:var(--bg2)}header .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-weight:800;letter-spacing:.08em;color:var(--gold2);text-decoration:none}nav a{margin-left:14px;text-decoration:none;font-size:14px}
+h1{font-size:26px;line-height:1.2;margin:22px 0 6px}.sub{color:var(--tx2);margin:0 0 14px}
+.note{background:rgba(214,180,106,.1);border:1px solid var(--bd);border-radius:10px;padding:10px 12px;font-size:14px;color:var(--tx2);margin:12px 0}
+.bar{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.chip{border:1px solid var(--bd);background:transparent;color:var(--tx);padding:8px 14px;border-radius:99px;font-size:14px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gold);color:#07152E;font-weight:700}
+.card{background:var(--bg2);border:1px solid var(--bd);border-radius:12px;padding:14px;margin:10px 0}
+.card h2{font-size:17px;margin:0 0 4px}.meta{color:var(--tx2);font-size:14px}.tags{margin:8px 0}.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;border:1px solid var(--bd);margin:0 6px 4px 0;color:var(--gold2)}
+.btn{display:inline-block;margin-top:6px;background:var(--gold);color:#07152E;font-weight:700;padding:10px 16px;border-radius:8px;text-decoration:none}
+footer{padding:24px 0 40px;color:var(--tx2);font-size:13px;border-top:1px solid var(--bd);margin-top:24px}
+</style></head><body>
+<header><div class="w"><a class="logo" href="/">NEXACORE</a><nav><a href="/">Home</a><a href="/jobs">Jobs</a></nav></div></header>
+<main class="w">
+<h1>All openings from the last 14 days</h1>
+<p class="sub">Every role listed on the board since <span id="since">two weeks ago</span>. Updated <span id="upd">daily</span>. <a href="/jobs">Today's 100 on the front page</a>.</p>
+<div class="note">Verify before you apply. These listings are collected from public job pages. NEXACORE Academy is not the employer and does not charge for these links. Never pay money to get a job. We do not guarantee any job or placement.</div>
+
+<p class="meta" style="margin:16px 0 4px">Track</p>
+<div class="bar" id="barTrack">
+<button class="chip" data-f="all" aria-pressed="true">All</button>
+<button class="chip" data-f="fresher" aria-pressed="false">Freshers</button>
+<button class="chip" data-f="exp" aria-pressed="false">Experienced</button>
+<button class="chip" data-f="walkin" aria-pressed="false">Walk-in</button>
+</div>
+
+<p class="meta" style="margin:10px 0 4px">Recently added</p>
+<div class="bar" id="barWhen">
+<button class="chip" data-f="any" aria-pressed="true">Any time</button>
+<button class="chip" data-f="today" aria-pressed="false">Today</button>
+<button class="chip" data-f="3d" aria-pressed="false">Last 3 days</button>
+<button class="chip" data-f="7d" aria-pressed="false">This week</button>
+</div>
+
+<p class="meta" style="margin:10px 0 4px">Location</p>
+<div class="bar" id="barLoc">
+<button class="chip" data-f="all" aria-pressed="true">All</button>
+<button class="chip" data-f="Visakhapatnam" aria-pressed="false">Visakhapatnam</button>
+<button class="chip" data-f="Vijayawada" aria-pressed="false">Vijayawada</button>
+<button class="chip" data-f="Hyderabad" aria-pressed="false">Hyderabad</button>
+<button class="chip" data-f="Bengaluru" aria-pressed="false">Bengaluru</button>
+<button class="chip" data-f="Pune" aria-pressed="false">Pune</button>
+<button class="chip" data-f="Chennai" aria-pressed="false">Chennai</button>
+<button class="chip" data-f="Remote" aria-pressed="false">Remote</button>
+<button class="chip" data-f="India" aria-pressed="false">India</button>
+</div>
+
+<p class="meta" id="cnt" style="margin-top:14px">Loading openings...</p>
+<div id="list"></div>
+<noscript><p>Please enable JavaScript to see the job list, or message us on WhatsApp +91 79939 24499.</p></noscript>
+</main>
+<footer><div class="w">NEXACORE Academy, Draksharama, Andhra Pradesh. WhatsApp +91 79939 24499. <a href="/">Courses and free demo</a></div></footer>
+<script>
+(function(){
+var J=[],T="all",W="any",L="all",list=document.getElementById("list"),cnt=document.getElementById("cnt");
+function ok(u){return /^https?:\/\//i.test(u)}
+function age(d){return Math.floor((Date.now()-Date.parse(d))/864e5)}
+function days(d){var n=age(d);return n<=0?"Posted today":n==1?"Posted yesterday":"Posted "+n+" days ago"}
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function passTrack(j){return T=="all"||(T=="fresher"&&j.fresher)||(T=="exp"&&!j.fresher)||(T=="walkin"&&j.walkIn)}
+function passWhen(j){var n=age(j.datePosted);if(W=="today")return n<=0;if(W=="3d")return n<=2;if(W=="7d")return n<=6;return true}
+function passLoc(j){if(L=="all")return true;if(L=="Remote")return j.roleType=="Remote";return j.location==L}
+function draw(){
+var a=J.filter(function(j){return passTrack(j)&&passWhen(j)&&passLoc(j)});
+cnt.textContent=a.length+(a.length==1?" opening":" openings")+" in this filter";
+list.textContent="";
+a.forEach(function(j){var c=el("div","card"),h=el("h2",null,j.title);c.appendChild(h);
+c.appendChild(el("div","meta",j.company+" · "+j.location+" · "+j.roleType));
+var t=el("div","tags");if(j.fresher)t.appendChild(el("span","tag","Fresher"));if(j.walkIn)t.appendChild(el("span","tag","Walk-in"));t.appendChild(el("span","tag",j.category||""));t.appendChild(el("span","tag",days(j.datePosted)));c.appendChild(t);
+if(ok(j.applyLink)){var l=el("a","btn","Apply on the company or listing site");l.href=j.applyLink;l.target="_blank";l.rel="noopener noreferrer nofollow";c.appendChild(l)}
+list.appendChild(c)});
+if(!a.length)list.appendChild(el("p","meta","No openings match these filters. Try All or Any time."))}
+function wire(id,setter){var b=document.getElementById(id);b.addEventListener("click",function(e){var t=e.target.closest("button");if(!t)return;setter(t.dataset.f);[].forEach.call(b.children,function(x){x.setAttribute("aria-pressed",x===t)});draw()})}
+wire("barTrack",function(v){T=v});wire("barWhen",function(v){W=v});wire("barLoc",function(v){L=v});
+fetch("/jobs-all.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){J=d.jobs||[];
+document.getElementById("upd").textContent=d.updated||"daily";
+if(J.length){var oldest=J.reduce(function(a,b){return a.datePosted<b.datePosted?a:b}).datePosted;document.getElementById("since").textContent=new Date(oldest).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}
+draw()}).catch(function(){cnt.textContent="Could not load the list. Please refresh or message us on WhatsApp +91 79939 24499."});
+})();
+</script></body></html>
