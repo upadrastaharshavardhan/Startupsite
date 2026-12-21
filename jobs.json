@@ -1,6 +1,226 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "jobs": [
+  {
+   "title": "Associate Software Developer (Fresher, MERN, 0-1 yr)",
+   "company": "KIAQ Technologies",
+   "location": "Chennai",
+   "roleType": "Hybrid",
+   "category": "Software",
+   "applyLink": "https://career.kiaq.in/jobs/695ab187d6d09675aed587a8",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Associate Software QA Analyst",
+   "company": "Trissential",
+   "location": "Chennai",
+   "roleType": "Hybrid",
+   "category": "QA and testing",
+   "applyLink": "https://iacfgs.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/trissential/job/2752",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Associate Software QA Analyst",
+   "company": "Expleo",
+   "location": "Chennai",
+   "roleType": "Hybrid",
+   "category": "QA and testing",
+   "applyLink": "https://www.todaywalkin.com/jobs/6b2805dade23a607566644f3",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Test Engineer I (Fresher, 0-2 yrs)",
+   "company": "Wadhwani AI",
+   "location": "Delhi",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.joblaggayi.in/jobs/qa-test-engineer-i-de5f49",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Fresher Automation QA Trainee (Selenium, Playwright)",
+   "company": "Gradebuzz",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://fresherjobss.com/job/3205/fresher-automation-qa-selenium-playwright-trainee-bengaluru",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Tester (0-1 yr)",
+   "company": "upcar.ai",
+   "location": "Hyderabad",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-tester-upcar-ai-hyderabad-secunderabad-telangana-70319704",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Test Engineer (Fresher, 0-1 yr)",
+   "company": "Spinxhire",
+   "location": "Hyderabad",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/software-test-engineer-fresher-spinxhire-hyderabad-secunderabad-telangana-70300469",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Testing Engineer",
+   "company": "Nithish Software Solutions",
+   "location": "Visakhapatnam",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.sercanto.in/detail/a/software-testing-engineer_visakhapatnam_256004939",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Trainee Software Engineer (Hybrid, Pune)",
+   "company": "Academian",
+   "location": "Pune",
+   "roleType": "Hybrid",
+   "category": "Software",
+   "applyLink": "https://alion.io/job/academian-trainee-software-engineer",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Quality Assurance Intern",
+   "company": "Vettrion",
+   "location": "Indore",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://vettrion.ai/jobs/quality-assurance-intern-onsite-india-51401",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Python (3-5 yrs)",
+   "company": "Synechron",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/qa-python-synechron-bengaluru-bangalore-70371623",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Quality Engineer - Salesforce and Test Automation",
+   "company": "Veradigm",
+   "location": "Pune",
+   "roleType": "Remote",
+   "category": "QA and testing",
+   "applyLink": "https://veradigm.wd12.myworkdayjobs.com/en-US/VR/job/Quality-Engineer_JR11093-1",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "QA Engineer - General (India, Remote)",
+   "company": "ALLSTARSIT",
+   "location": "India",
+   "roleType": "Remote",
+   "category": "QA and testing",
+   "applyLink": "https://www.allstarsit.com/job-posts/qa-engineer-general-india-remote-v7lq4b",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Associate IT Developer - LLM Engineer (2-4 yrs)",
+   "company": "Medtronic",
+   "location": "Hyderabad",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://www.jobaaj.com/job/medtronic-associate-it-developer-llm-engineer-nanakramguda-hyderabad-india-2-to-4-years-2331828",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "LLM Model Developer (2-4 yrs)",
+   "company": "Archer",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://www.foundit.in/job/llm-model-developer-large-language-models-2-4-yrs-archer-bengaluru-bangalore-70333570",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI Engineer - LLM and Generative AI (2-5 yrs)",
+   "company": "Dimiverse",
+   "location": "Delhi",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://www.foundit.in/job/ai-engineer-llm-generative-ai-dimiverse-delhi-70374276",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI Engineer",
+   "company": "DHL",
+   "location": "Chennai",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://jobsfrontrunner.com/jobs/dhl-ai-engineer-1isao",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Gen AI Engineer (2-3 yrs)",
+   "company": "Pirllabs",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://www.foundit.in/job/gen-ai-engineer-pirllabs-bengaluru-bangalore-70370698",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Quality Test Analyst - SDET (Java, Selenium, Playwright)",
+   "company": "TSYS",
+   "location": "Pune",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://techroles.co/jobs/tsys-quality-test-analyst-sdet-java-selenium-playwright-apiui-pune-4baabc66926e83e1",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Software Engineer - Test Automation (2-5 yrs)",
+   "company": "Algoshack",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.jobaaj.com/job/algoshack-software-engineer-test-automation-bangalore-india-2-to-5-years-2367441",
+   "datePosted": "2026-12-21",
+   "walkIn": false,
+   "fresher": false
+  },
   {
    "title": "Apprentice - Associate Software Engineer (closes 14 Jan 2027)",
    "company": "Red Hat",
@@ -695,105 +915,6 @@
    "fresher": true
   },
   {
-   "title": "Full Stack Developer (Fresher, walk-in 21-23 Dec)",
-   "company": "Dharani Info Technologies",
-   "location": "Guntur",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://jobviareferral.com/%f0%9f%9a%80-full-stack-developer-jobs-for-freshers-at-dharani-info-technologies-dit-walk-in-drive-2026/",
-   "datePosted": "2026-12-17",
-   "walkIn": true,
-   "fresher": true
-  },
-  {
-   "title": "Software Development Engineer in Test (0-1 yr)",
-   "company": "Align Technology",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/software-development-engineer-in-test-align-technology-hyderabad-secunderabad-telangana-70295381",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Software Engineer (0-1 yr)",
-   "company": "Aon",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://www.foundit.in/job/software-engineer-aon-bengaluru-bangalore-70253655",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Software Engineer I (Fresher)",
-   "company": "Woundtech",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://useastra.in/jobs/woundtech-software-engineer-i-31001",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Software Engineer (0-1 yr)",
-   "company": "Varicash",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://devsunite.com/jobs/varicash-software-engineer-bengaluru-east-dec2026-fb3233",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Junior Software Developer (0-1 yr)",
-   "company": "ReliaQuest",
-   "location": "Pune",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://www.joblaggayi.in/jobs/junior-software-developer-55fcc2",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "QA Engineer (0-1 yr)",
-   "company": "TAC Security",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/quality-assurance-engineer-tac-security-bengaluru-bangalore-70258238",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "QA Specialist (0-1 yr)",
-   "company": "Capco",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/quality-assurance-specialist-capco-bengaluru-bangalore-70083134",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "QA Automation Intern (0-1 yr)",
-   "company": "FinAcPlus",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/qa-automation-intern-finacplus-bengaluru-bangalore-70256123",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
    "title": "AI Engineer - GenAI and Accelerators (3-5 yrs)",
    "company": "Sigmoid",
    "location": "Bengaluru",
@@ -803,6 +924,17 @@
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "Full Stack Developer (Fresher, walk-in 21-23 Dec)",
+   "company": "Dharani Info Technologies",
+   "location": "Guntur",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://jobviareferral.com/%f0%9f%9a%80-full-stack-developer-jobs-for-freshers-at-dharani-info-technologies-dit-walk-in-drive-2026/",
+   "datePosted": "2026-12-17",
+   "walkIn": true,
+   "fresher": true
   },
   {
    "title": "AI/ML Engineer - Full Stack LLM Development (2-5 yrs)",
@@ -816,6 +948,17 @@
    "fresher": false
   },
   {
+   "title": "Software Development Engineer in Test (0-1 yr)",
+   "company": "Align Technology",
+   "location": "Hyderabad",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/software-development-engineer-in-test-align-technology-hyderabad-secunderabad-telangana-70295381",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "GenAI Engineer - Agentic AI and RAG (3-5 yrs)",
    "company": "yminds.ai",
    "location": "Bengaluru",
@@ -825,6 +968,17 @@
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "Software Engineer (0-1 yr)",
+   "company": "Aon",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://www.foundit.in/job/software-engineer-aon-bengaluru-bangalore-70253655",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "AI Engineer, Associate (3-5 yrs)",
@@ -838,6 +992,17 @@
    "fresher": false
   },
   {
+   "title": "Software Engineer I (Fresher)",
+   "company": "Woundtech",
+   "location": "Hyderabad",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://useastra.in/jobs/woundtech-software-engineer-i-31001",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "Generative AI Engineer (2-5 yrs)",
    "company": "Techolution",
    "location": "Hyderabad",
@@ -847,6 +1012,17 @@
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "Software Engineer (0-1 yr)",
+   "company": "Varicash",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://devsunite.com/jobs/varicash-software-engineer-bengaluru-east-dec2026-fb3233",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "AI Engineer (3-5 yrs)",
@@ -860,6 +1036,17 @@
    "fresher": false
   },
   {
+   "title": "Junior Software Developer (0-1 yr)",
+   "company": "ReliaQuest",
+   "location": "Pune",
+   "roleType": "On-site",
+   "category": "Software",
+   "applyLink": "https://www.joblaggayi.in/jobs/junior-software-developer-55fcc2",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "QA Automation Engineer (3-5 yrs)",
    "company": "Zensar Technologies",
    "location": "Bengaluru",
@@ -869,6 +1056,17 @@
    "datePosted": "2026-12-17",
    "walkIn": false,
    "fresher": false
+  },
+  {
+   "title": "QA Engineer (0-1 yr)",
+   "company": "TAC Security",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-engineer-tac-security-bengaluru-bangalore-70258238",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
   },
   {
    "title": "Automation Test Engineers (3-5 yrs)",
@@ -882,6 +1080,17 @@
    "fresher": false
   },
   {
+   "title": "QA Specialist (0-1 yr)",
+   "company": "Capco",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-specialist-capco-bengaluru-bangalore-70083134",
+   "datePosted": "2026-12-17",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
    "title": "Test Automation Engineer (Offshore)",
    "company": "Allwyn Corporation",
    "location": "Bengaluru",
@@ -889,215 +1098,6 @@
    "category": "QA and testing",
    "applyLink": "https://jobs.ashbyhq.com/allwyn-corp/5ea73dc1-eb5b-4db7-957b-c040a9e4c20a",
    "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "System Software Engineer - QA, Python and PyTest",
-   "company": "Hewlett Packard Enterprise",
-   "location": "Bengaluru",
-   "roleType": "Hybrid",
-   "category": "QA and testing",
-   "applyLink": "https://builtin.com/job/system-software-engineer/13366324",
-   "datePosted": "2026-12-17",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Software Developer Engineer (0-2 yrs)",
-   "company": "Oracle",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://careers.oracle.com/en/sites/jobsearch/job/352946/",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Software Engineer II, In Test (SDET, 3-5 yrs)",
-   "company": "Mitratech",
-   "location": "India",
-   "roleType": "Unspecified",
-   "category": "QA and testing",
-   "applyLink": "https://job-boards.greenhouse.io/mitratech/jobs/8403222",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Software Dev Engineer I (University Talent, 2025/2026 grads)",
-   "company": "Amazon",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://www.amazon.jobs/en/jobs/10623018/software-dev-engineer-i-amazon-university-talent-acquisition",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Advanced Engineer Quality - SDET (3+ yrs)",
-   "company": "Albertsons Companies",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://alion.io/job/albertsons-companies-advanced-engineer-quality-sdet",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Software Engineer - Payroll (0-1 yr)",
-   "company": "Infor",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://www.foundit.in/job/software-engineer-infor-hyderabad-secunderabad-telangana-70260244",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "QA Engineer - Automation (3-5 yrs)",
-   "company": "superpe marketplace",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/quality-assurance-engineer-superpe-marketplace-private-limited-bengaluru-bangalore-70255814",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "AI-Native Software Engineer - Trainee (Intern)",
-   "company": "Spektra Systems",
-   "location": "India",
-   "roleType": "Remote",
-   "category": "Software",
-   "applyLink": "https://alion.io/job/spektra-systems-ai-native-software-engineer-trainee",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Selenium Java Automation Tester (3-5 yrs)",
-   "company": "Infosys",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/selenium-java-automation-tester-infosys-bengaluru-bangalore-70275170",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "SDET1 - SDET Intern",
-   "company": "SS Supply Chain Solutions (3SC)",
-   "location": "Gurugram",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://alion.io/job/ss-supply-chain-solutions-sdet1",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "SDET - Automation QA Engineer (Playwright, 3-5 yrs)",
-   "company": "Vinovaai",
-   "location": "Chennai",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/sdet-automation-qa-engineer-vinovaai-private-limited-chennai-70275559",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Associate Software Developer (Fresher)",
-   "company": "Pinkmoon Technologies",
-   "location": "Vijayawada",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://internshala.com/job/detail/fresher-associate-software-developer-job-in-vijayawada-rural-sub-district-at-pinkmoon-technologies1797308109",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Generative AI Engineer (2-5 yrs)",
-   "company": "Coffeebeans Consulting",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "AI and ML",
-   "applyLink": "https://www.foundit.in/job/generative-ai-engineer-coffeebeans-consulting-hyderabad-secunderabad-telangana-70299492",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "QA Scientist (0-2 yrs)",
-   "company": "Schrodinger",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://devsunite.com/jobs/schrdinger-qa-scientist-hyderabad-hyderabad-dec2026-c35009",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "AI Platform Engineering Specialist (3-6 yrs)",
-   "company": "SAP",
-   "location": "Bengaluru",
-   "roleType": "Hybrid",
-   "category": "AI and ML",
-   "applyLink": "https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000165223584",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "SDET - Java Selenium Automation Testing (0-1 yr)",
-   "company": "Capgemini",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://www.founditgulf.com/job/sdet-java-selenium-automation-testing-capgemini-hyderabad-secunderabad-telangana-70044418",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Systems Engineer - GenAI, Automation and Storage",
-   "company": "Hewlett Packard Enterprise",
-   "location": "Bengaluru",
-   "roleType": "Hybrid",
-   "category": "AI and ML",
-   "applyLink": "https://hpe.wd5.myworkdayjobs.com/en-US/WFMathpe/job/Systems-Engineer---GenAI---Automation-and-Storage_1219519-1",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Full Stack Developer (Fresher)",
-   "company": "10Decoders",
-   "location": "Madurai",
-   "roleType": "On-site",
-   "category": "Software",
-   "applyLink": "https://alion.io/job/10decoders-full-stack-developer-fresher",
-   "datePosted": "2026-12-16",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "DevOps Engineer (3+ yrs)",
-   "company": "LogicMonitor",
-   "location": "Pune",
-   "roleType": "On-site",
-   "category": "DevOps and cloud",
-   "applyLink": "https://alion.io/job/logicmonitor-devops-engineer",
-   "datePosted": "2026-12-16",
    "walkIn": false,
    "fresher": false
   }
