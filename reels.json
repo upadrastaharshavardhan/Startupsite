@@ -1,6 +1,42 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "entries": [
+  {
+   "title": "QA Engineer - General (3-5 yrs)",
+   "company": "ALLSTARSIT",
+   "location": "India (Remote)",
+   "track": "experienced",
+   "deadline": "No last date listed",
+   "applyLink": "https://www.allstarsit.com/job-posts/qa-engineer-general-india-remote-v7lq4b",
+   "dateUsed": "2026-12-22"
+  },
+  {
+   "title": "Senior Quality Engineer - Selenium (3+ yrs)",
+   "company": "UnitedHealth Group",
+   "location": "Noida",
+   "track": "experienced",
+   "deadline": "No last date listed",
+   "applyLink": "https://careers.unitedhealthgroup.com/job/noida/senior-quality-engineer-selenium/34088/104872819408",
+   "dateUsed": "2026-12-22"
+  },
+  {
+   "title": "Fresher Automation QA Trainee (Selenium, Playwright)",
+   "company": "Gradebuzz",
+   "location": "Bengaluru",
+   "track": "fresher",
+   "deadline": "No last date listed",
+   "applyLink": "https://fresherjobss.com/job/3205/fresher-automation-qa-selenium-playwright-trainee-bengaluru",
+   "dateUsed": "2026-12-22"
+  },
+  {
+   "title": "Associate Software Developer (Fresher, MERN, 0-1 yr)",
+   "company": "KIAQ Technologies",
+   "location": "Chennai",
+   "track": "fresher",
+   "deadline": "No last date listed",
+   "applyLink": "https://career.kiaq.in/jobs/695ab187d6d09675aed587a8",
+   "dateUsed": "2026-12-22"
+  },
   {
    "title": "Software Engineer - Trainee",
    "company": "Vivify Healthcare",
@@ -56,7 +92,7 @@
    "dateUsed": "2026-12-18"
   },
   {
-   "title": "AI Engineer - GenAI and Accelerators (3-5 yrs)",
+   "title": "Associate Lead Data Scientist - AI Engineer",
    "company": "Sigmoid",
    "location": "Bengaluru",
    "track": "experienced",
