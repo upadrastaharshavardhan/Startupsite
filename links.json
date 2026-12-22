@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "picks": [
   {
-   "title": "Associate - QA and API Testing (Fresher, up to 2 yrs)",
-   "company": "Virtusa",
-   "location": "Hyderabad",
-   "track": "fresher",
-   "deadline": "No last date listed",
-   "applyLink": "https://hiredoor.in/jobs/associate-qa-api-testing--49d537"
-  },
-  {
-   "title": "Software Tester (Freshers welcome)",
-   "company": "Innowaft",
-   "location": "Rajahmundry",
-   "track": "fresher",
-   "deadline": "No last date listed",
-   "applyLink": "https://jeevikaindia.com/jobs.php?job=JEV2612C99E56EACB"
-  },
-  {
-   "title": "SDET - Automation QA Engineer (3-5 yrs)",
-   "company": "VinovaAI",
+   "title": "Associate Software Developer (Fresher, MERN, 0-1 yr)",
+   "company": "KIAQ Technologies",
    "location": "Chennai",
-   "track": "experienced",
+   "track": "fresher",
    "deadline": "No last date listed",
-   "applyLink": "https://www.foundit.in/job/sdet-automation-qa-engineer-vinovaai-private-limited-chennai-70275559"
+   "applyLink": "https://career.kiaq.in/jobs/695ab187d6d09675aed587a8"
   },
   {
-   "title": "Automation Testing Engineer (2-4 yrs)",
-   "company": "Global Payments",
-   "location": "Pune",
+   "title": "Fresher Automation QA Trainee (Selenium, Playwright)",
+   "company": "Gradebuzz",
+   "location": "Bengaluru",
+   "track": "fresher",
+   "deadline": "No last date listed",
+   "applyLink": "https://fresherjobss.com/job/3205/fresher-automation-qa-selenium-playwright-trainee-bengaluru"
+  },
+  {
+   "title": "Senior Quality Engineer - Selenium (3+ yrs)",
+   "company": "UnitedHealth Group",
+   "location": "Noida",
    "track": "experienced",
    "deadline": "No last date listed",
-   "applyLink": "https://jobsfrontrunner.com/jobs/global-payments-inc-automation-testing-2-4-years-of-expertise-in-java-selenium-bdd-1l02d"
+   "applyLink": "https://careers.unitedhealthgroup.com/job/noida/senior-quality-engineer-selenium/34088/104872819408"
+  },
+  {
+   "title": "QA Engineer - General (3-5 yrs)",
+   "company": "ALLSTARSIT",
+   "location": "India (Remote)",
+   "track": "experienced",
+   "deadline": "No last date listed",
+   "applyLink": "https://www.allstarsit.com/job-posts/qa-engineer-general-india-remote-v7lq4b"
   }
  ]
 }
