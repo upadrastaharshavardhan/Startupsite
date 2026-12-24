@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "picks": [
   {
-   "title": "Associate Software Developer (Fresher, MERN, 0-1 yr)",
-   "company": "KIAQ Technologies",
-   "location": "Chennai",
+   "title": "QA / Software Tester (Fresher)",
+   "company": "JustJi",
+   "location": "Vijayawada",
    "track": "fresher",
    "deadline": "No last date listed",
-   "applyLink": "https://career.kiaq.in/jobs/695ab187d6d09675aed587a8"
+   "applyLink": "https://www.justji.com/careers/vijayawada/qa-tester-fresher"
   },
   {
-   "title": "Fresher Automation QA Trainee (Selenium, Playwright)",
-   "company": "Gradebuzz",
-   "location": "Bengaluru",
+   "title": "Quality Assurance Engineer (freshers encouraged)",
+   "company": "CheckMark",
+   "location": "Hyderabad",
    "track": "fresher",
-   "deadline": "No last date listed",
-   "applyLink": "https://fresherjobss.com/job/3205/fresher-automation-qa-selenium-playwright-trainee-bengaluru"
+   "deadline": "Immediate joining, no last date listed",
+   "applyLink": "https://hopincareers.com/jobs/quality-assurance-engineer-checkmark-7ec7af93"
   },
   {
-   "title": "SDET",
-   "company": "Kobie",
+   "title": "API Automation Test Engineer",
+   "company": "Infosys",
+   "location": "Bengaluru / Pune / Chennai",
+   "track": "experienced",
+   "deadline": "Closes 20 Feb 2027",
+   "applyLink": "https://www.jobaaj.com/job/infosys-api-automation-testing-3-5-yrs-hybrid-pune-chennai-bengaluru-3-to-5-years-2373260"
+  },
+  {
+   "title": "SDET / QA Engineer (Automation)",
+   "company": "AppsForBharat",
    "location": "Bengaluru",
    "track": "experienced",
    "deadline": "No last date listed",
-   "applyLink": "https://jobs.lever.co/kobie/f05856c8-23be-4024-b417-d19a342a1027"
-  },
-  {
-   "title": "QA Engineer - General (3-5 yrs)",
-   "company": "ALLSTARSIT",
-   "location": "India (Remote)",
-   "track": "experienced",
-   "deadline": "No last date listed",
-   "applyLink": "https://www.allstarsit.com/job-posts/qa-engineer-general-india-remote-v7lq4b"
+   "applyLink": "https://builtin.com/job/sdet-qa-engineer-automation/13765640"
   }
  ]
 }
