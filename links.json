@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "picks": [
   {
-   "title": "QA / Software Tester (Fresher)",
-   "company": "JustJi",
-   "location": "Vijayawada",
+   "title": "Software Tester",
+   "company": "Young Minds Technology Solutions",
+   "location": "Tirupati",
    "track": "fresher",
    "deadline": "No last date listed",
-   "applyLink": "https://www.justji.com/careers/vijayawada/qa-tester-fresher"
+   "applyLink": "https://www.shine.com/jobs/software-tester/young-minds-technology-solutions-pvt-ltd/19940222"
   },
   {
-   "title": "Quality Assurance Engineer (freshers encouraged)",
-   "company": "CheckMark",
-   "location": "Hyderabad",
+   "title": "Trainee (all batches, 3.5 LPA)",
+   "company": "NTT DATA",
+   "location": "Hyderabad / Pune",
    "track": "fresher",
-   "deadline": "Immediate joining, no last date listed",
-   "applyLink": "https://hopincareers.com/jobs/quality-assurance-engineer-checkmark-7ec7af93"
+   "deadline": "31 Dec 2026",
+   "applyLink": "https://jobdexo.com/job-custom.php?id=C005-J379&slug=trainee-ntt-data-2026"
   },
   {
-   "title": "API Automation Test Engineer",
-   "company": "Infosys",
-   "location": "Bengaluru / Pune / Chennai",
-   "track": "experienced",
-   "deadline": "Closes 20 Feb 2027",
-   "applyLink": "https://www.jobaaj.com/job/infosys-api-automation-testing-3-5-yrs-hybrid-pune-chennai-bengaluru-3-to-5-years-2373260"
-  },
-  {
-   "title": "SDET / QA Engineer (Automation)",
-   "company": "AppsForBharat",
-   "location": "Bengaluru",
+   "title": "Quality Analyst / Automation Test Engineer (3-5 yrs)",
+   "company": "flydocs",
+   "location": "Noida",
    "track": "experienced",
    "deadline": "No last date listed",
-   "applyLink": "https://builtin.com/job/sdet-qa-engineer-automation/13765640"
+   "applyLink": "https://flydocs.zohorecruit.in/jobs/Careers/61915000013992046/Quality-Analyst"
+  },
+  {
+   "title": "AI/ML Engineer (2-5 yrs)",
+   "company": "Codvera",
+   "location": "India (Remote)",
+   "track": "experienced",
+   "deadline": "31 Dec 2026",
+   "applyLink": "https://www.codvera.in/careers/ai-ml-engineer"
   }
  ]
 }
