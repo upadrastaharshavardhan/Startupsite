@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "picks": [
   {
-   "title": "Trainee (all batches, 3.5 LPA)",
-   "company": "NTT DATA",
-   "location": "Hyderabad / Pune",
+   "title": "Software Test Engineer I (Fresher)",
+   "company": "Thermo Fisher Scientific",
+   "location": "Hyderabad",
    "track": "fresher",
-   "deadline": "Closes 31 Dec 2026",
-   "applyLink": "https://jobdexo.com/job-custom.php?id=C005-J379&slug=trainee-ntt-data-2026"
+   "deadline": "No last date stated",
+   "applyLink": "https://www.foundit.in/job/software-test-engineer-i-thermo-fisher-scientific-hyderabad-secunderabad-telangana-70423371"
   },
   {
-   "title": "Trainee Product Engineer (0-1 yr)",
-   "company": "testometer edutech",
+   "title": "Trainee Test Engineer",
+   "company": "CoreFlex Solutions",
    "location": "Pune",
    "track": "fresher",
-   "deadline": "No last date listed",
-   "applyLink": "https://www.foundit.in/job/trainee-product-engineer-testometer-edutech-pune-70331981"
-  },
-  {
-   "title": "QA Engineer (0-1 yr)",
-   "company": "Span India",
-   "location": "Bengaluru",
-   "track": "fresher",
-   "deadline": "No last date listed",
-   "applyLink": "https://www.foundit.in/job/qa-engineer-span-india-bengaluru-bangalore-70298970"
+   "deadline": "No last date stated",
+   "applyLink": "https://www.collective.work/jobs/en/trainee-test-engineer-cmxyfi3dbngus01im6awve4m0-ihkn"
   },
   {
    "title": "Automation Test Engineer (3-5 yrs)",
-   "company": "TECEZE",
-   "location": "Chennai",
+   "company": "Infosys",
+   "location": "Hyderabad",
    "track": "experienced",
-   "deadline": "No last date listed",
-   "applyLink": "https://www.foundit.in/job/automation-test-engineer-teceze-chennai-70426134"
+   "deadline": "No last date stated",
+   "applyLink": "https://www.foundit.in/job/automation-test-engineer-infosys-hyderabad-secunderabad-telangana-70275384"
+  },
+  {
+   "title": "Agentic AI Engineer (1-3 yrs)",
+   "company": "Sails Software",
+   "location": "Visakhapatnam",
+   "track": "experienced",
+   "deadline": "No last date stated",
+   "applyLink": "https://www.asaitech.in/jobs/sailssoftware_1163212/agentic-ai-engineer"
   }
  ]
 }
