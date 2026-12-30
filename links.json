@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "picks": [
-  {
-   "title": "Associate - Software Tester (0-2 yrs)",
-   "company": "Virtusa",
-   "location": "Hyderabad",
-   "track": "fresher",
-   "deadline": "No last date stated",
-   "applyLink": "https://joinsaarthi.com/drives/6857ffce-cd2b-4f28-8049-996d7747952d"
-  },
-  {
-   "title": "QA Automation Engineer",
-   "company": "NETGEAR",
-   "location": "Bengaluru (hybrid)",
-   "track": "experienced",
-   "deadline": "No last date stated",
-   "applyLink": "https://jobs.ashbyhq.com/netgear/43f54f9e-60d3-4117-926f-8eab939c4fb2"
-  },
   {
    "title": "AI-First Trainee Software Engineer (Campus Drive)",
    "company": "Cyber Infrastructure (CIS)",
@@ -32,6 +16,22 @@
    "track": "experienced",
    "deadline": "No last date stated",
    "applyLink": "https://www.foundit.in/job/machine-learning-engineer-nuplay-ai-bengaluru-bangalore-70438459"
+  },
+  {
+   "title": "Software Engineer (Fresher 2025/2026 batch)",
+   "company": "Vinsol",
+   "location": "Remote",
+   "track": "fresher",
+   "deadline": "No last date stated",
+   "applyLink": "https://vinsol.zohorecruit.in/jobs/Careers/205403000000369057"
+  },
+  {
+   "title": "QA Automation Engineer (2-6 yrs)",
+   "company": "Kensium",
+   "location": "Hyderabad",
+   "track": "experienced",
+   "deadline": "No last date stated",
+   "applyLink": "https://jobsfrontrunner.com/jobs/kensium-qa-automation-engineer-1t2m5"
   }
  ]
 }
