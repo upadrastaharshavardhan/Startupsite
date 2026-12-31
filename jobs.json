@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "jobs": [
+  {
+   "title": "QA Automation Engineer (0-1 yr)",
+   "company": "Quest Global",
+   "location": "Chennai",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/qa-automation-engineer-quest-global-chennai-70456327",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Trainee / Associate Software Engineer",
+   "company": "GrapeCity",
+   "location": "Noida",
+   "roleType": "Unspecified",
+   "category": "Software",
+   "applyLink": "https://hiringdrives.com/jobs/trainee-associate-software-engineer-at-grapecity-noida/",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Associate Software Engineer",
+   "company": "WebPT",
+   "location": "Hyderabad",
+   "roleType": "Hybrid",
+   "category": "Software",
+   "applyLink": "https://builtin.com/job/associate-software-engineer/14029888",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "IT Trainee - Software Development, AI and Data",
+   "company": "Tolcii Worldwide",
+   "location": "Mumbai",
+   "roleType": "Unspecified",
+   "category": "Software",
+   "applyLink": "https://hopincareers.com/jobs/it-trainee-software-development-ai-data-technologies-tolcii-worldwide-97015",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Associate Data Engineer (up to 2 yrs)",
+   "company": "Brillio",
+   "location": "Bengaluru",
+   "roleType": "On-site",
+   "category": "Data",
+   "applyLink": "https://builtin.com/job/associate-data-engineer-r01575048/13899995",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Quality Assurance Engineer (Fresher)",
+   "company": "AZTransfer",
+   "location": "Hyderabad",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/quality-assurance-engineer-aztransfer-hyderabad-secunderabad-telangana-70493254",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Senior Test Engineer",
+   "company": "Coforge",
+   "location": "Greater Noida",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://careers.coforge.com/coforge/jobview/senior-test-engineer-greater-noida-2026120311332668",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI Engineer",
+   "company": "2i Limited",
+   "location": "Bengaluru / Hyderabad",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://2itesting.com/vacancy/current-opportunities/?gh_jid=5083016101",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI/ML Engineer (2-3 yrs)",
+   "company": "Solvative",
+   "location": "Remote",
+   "roleType": "Remote",
+   "category": "AI and ML",
+   "applyLink": "https://jobs.sitepoint.com/solvative/aiml-engineer-7885442/",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Machine Learning Engineer (2-4 yrs)",
+   "company": "MERIL",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://www.foundit.in/job/machine-learning-engineer-meril-bengaluru-bangalore-70474985",
+   "datePosted": "2026-12-31",
+   "walkIn": false,
+   "fresher": false
+  },
   {
    "title": "QA Automation Engineer (Web and App, 0-1 yr)",
    "company": "Photon Interactive",
@@ -990,116 +1100,6 @@
    "datePosted": "2026-12-25",
    "walkIn": false,
    "fresher": true
-  },
-  {
-   "title": "DevOps Support Engineer (Fresher)",
-   "company": "ASCloud Secure",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "DevOps and cloud",
-   "applyLink": "https://internshala.com/job/detail/fresher-devops-support-engineer-job-in-bangalore-at-ascloudsecure1797576695",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Data Engineer (Fresher)",
-   "company": "Stage X Space",
-   "location": "Bengaluru",
-   "roleType": "On-site",
-   "category": "Data",
-   "applyLink": "https://www.collective.work/jobs/en/data-engineer-fresher-cmxw874krcqhp01hgfn26e0aq-utxg",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Junior Data Engineer (Fresher)",
-   "company": "Classic Technologies and Business Solutions",
-   "location": "Kochi",
-   "roleType": "Unspecified",
-   "category": "Data",
-   "applyLink": "https://builtin.com/job/junior-data-engineer/13810998",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Associate Data Engineer (up to 2 yrs)",
-   "company": "Brillio",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "Data",
-   "applyLink": "https://builtin.com/job/associate-data-engineer-r01575048/13899995",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Software Engineer Trainee (2025/2026 batch)",
-   "company": "Emerson",
-   "location": "Pune",
-   "roleType": "Unspecified",
-   "category": "Software",
-   "applyLink": "https://joinsaarthi.com/drives/be0e8266-0526-4f6f-8ddb-4f0b489c4e51",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Software Engineer (0-2 yrs)",
-   "company": "Siemens",
-   "location": "Chennai",
-   "roleType": "Unspecified",
-   "category": "Software",
-   "applyLink": "https://careerten.com/siemens-off-campus-drive-2026-software-engineer",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "SDET-2 (3-5 yrs)",
-   "company": "Blitz",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/sdet-2-blitz-bengaluru-bangalore-70006408",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "SDET II (2-6 yrs)",
-   "company": "Bright Money",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "QA and testing",
-   "applyLink": "https://www.instahyre.com/job-638305-sdet-3-at-bright-money-bangalore/",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "AI/ML Engineer - GenAI (2-5 yrs)",
-   "company": "Accenture",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "AI and ML",
-   "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5835150-S2079724_en",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "AI Engineer - AI assurance",
-   "company": "2i",
-   "location": "Hyderabad",
-   "roleType": "Unspecified",
-   "category": "AI and ML",
-   "applyLink": "https://builtin.com/job/ai-engineer/13722229",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": false
   }
  ]
 }
