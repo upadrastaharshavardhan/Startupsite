@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "picks": [
-  {
-   "title": "AI-First Trainee Software Engineer (Campus Drive)",
-   "company": "Cyber Infrastructure (CIS)",
-   "location": "Indore",
-   "track": "fresher",
-   "deadline": "No last date stated",
-   "applyLink": "https://career.cisin.com/job/trainee-software-developers"
-  },
-  {
-   "title": "Machine Learning Engineer (2-6 yrs)",
-   "company": "NuPlay",
-   "location": "Bengaluru",
-   "track": "experienced",
-   "deadline": "No last date stated",
-   "applyLink": "https://www.foundit.in/job/machine-learning-engineer-nuplay-ai-bengaluru-bangalore-70438459"
-  },
   {
    "title": "Software Engineer (Fresher 2025/2026 batch)",
    "company": "Vinsol",
@@ -32,6 +16,22 @@
    "track": "experienced",
    "deadline": "No last date stated",
    "applyLink": "https://jobsfrontrunner.com/jobs/kensium-qa-automation-engineer-1t2m5"
+  },
+  {
+   "title": "T&T Automation Testing - Associate Analyst",
+   "company": "Deloitte India",
+   "location": "Bengaluru",
+   "track": "fresher",
+   "deadline": "No last date stated",
+   "applyLink": "https://jobsfrontrunner.com/jobs/deloitte-india-sap-and-analytics-t-t-automation-testing-associate-analyst-quality-bengaluru-engineering-1xd4y"
+  },
+  {
+   "title": "DevOps Engineer (2-4 yrs)",
+   "company": "TDK",
+   "location": "Bengaluru",
+   "track": "experienced",
+   "deadline": "No last date stated",
+   "applyLink": "https://www.foundit.in/job/devops-engineer-tdk-bengaluru-bangalore-70260736"
   }
  ]
 }
