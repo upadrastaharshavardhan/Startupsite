@@ -1,6 +1,149 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
+  {
+   "title": "Software Test Automation Intern (Web and API Quality)",
+   "company": "OneSpotAI",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://www.foundit.in/job/software-test-automation-intern-web-and-api-quality-onespotai-bengaluru-bangalore-70518353",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Automation Engineer L1",
+   "company": "Aptos Retail",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://builtin.com/job/qa-automation-engineer-l1/14053954",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Associate QA Automation Engineer (Fresher)",
+   "company": "Inspired Infotech",
+   "location": "Hyderabad",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://inspiredinfotech.com/jobs/associate-qa-automation-engineer-fresher-hyderabad.html",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Automated Software QA and Playwright SDET Graduate",
+   "company": "Veridian Insurance Tech Hub",
+   "location": "India",
+   "roleType": "On-site",
+   "category": "QA and testing",
+   "applyLink": "https://jobsfrontrunner.com/jobs/veridian-insurance-tech-hub-gcc-automated-software-qa-playwright-sdet-graduate-1u19t",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Development Engineer Trainee",
+   "company": "DotPe",
+   "location": "Gurugram",
+   "roleType": "Unspecified",
+   "category": "Software",
+   "applyLink": "https://www.wantjob.in/jobs/software-development-engineer-trainee-at-dotpe-gurgaon-haryana-C4J4TEWmGoJWn6o0agJt",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Engineer Intern",
+   "company": "Syddhi Software Solutions",
+   "location": "Visakhapatnam",
+   "roleType": "Unspecified",
+   "category": "Software",
+   "applyLink": "https://bebee.com/in/jobs/software-engineer-intern-visakhapatnam-india-syddhi-software-solutions-vijayawada--techmap_in_20486826",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "Software Developer Trainee (Fresher)",
+   "company": "Callabri",
+   "location": "Vijayawada",
+   "roleType": "Unspecified",
+   "category": "Software",
+   "applyLink": "https://callabri.com/jobs/software-developer-trainee-fresher-vijayawada-andhra-pradesh",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": true
+  },
+  {
+   "title": "QA Automation Engineer - Python and Playwright (3-5 yrs)",
+   "company": "Analytical Intelligence International",
+   "location": "Remote",
+   "roleType": "Remote",
+   "category": "QA and testing",
+   "applyLink": "https://www.jobaaj.com/job/analytical-intelligence-international-qa-automation-engineer-python-playwright-ft-remote-india-india-3-to-5-years-2165093",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "AI Engineer (2-4 yrs)",
+   "company": "Ecolab Global Services",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://www.jobaaj.com/job/ecolab-global-services-ai-engineer-bengaluru-2-to-4-years-2322973",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "Generative AI Engineer (2-5 yrs)",
+   "company": "Tezo",
+   "location": "Hyderabad",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://www.jobaaj.com/job/tezo-generative-ai-engineer-hyderabad-2-to-5-years-2322874",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "QA Engineer (3+ yrs)",
+   "company": "UptimeAI",
+   "location": "Bengaluru",
+   "roleType": "Hybrid",
+   "category": "QA and testing",
+   "applyLink": "https://jobs.ashbyhq.com/uptimeai/7247b26c-c6aa-42d8-8ab7-7c636a858d00",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "ML Engineer (2-4 yrs)",
+   "company": "Alaan",
+   "location": "Bengaluru",
+   "roleType": "Unspecified",
+   "category": "AI and ML",
+   "applyLink": "https://hirastra.com/jobs/alaan-ml-engineer",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": false
+  },
+  {
+   "title": "QA Engineer (5+ yrs)",
+   "company": "Quadrantech",
+   "location": "Hyderabad",
+   "roleType": "Unspecified",
+   "category": "QA and testing",
+   "applyLink": "https://builtin.com/job/qa-engineer/14030287",
+   "datePosted": "2027-01-01",
+   "walkIn": false,
+   "fresher": false
+  },
   {
    "title": "QA Automation Engineer (0-1 yr)",
    "company": "Quest Global",
@@ -957,149 +1100,6 @@
    "datePosted": "2026-12-26",
    "walkIn": false,
    "fresher": false
-  },
-  {
-   "title": "AI/ML Engineer - GenAI (2-5 yrs)",
-   "company": "Accenture",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "AI and ML",
-   "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5807246-S2070926_en",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Generative AI Engineer (2-5 yrs)",
-   "company": "InvoLead",
-   "location": "Gurugram",
-   "roleType": "Hybrid",
-   "category": "AI and ML",
-   "applyLink": "https://jobsfrontrunner.com/jobs/involead-generative-ai-engineer-1rgp5",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "AI/ML Engineer (2-4 yrs)",
-   "company": "Talent 500 by ANSR",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "AI and ML",
-   "applyLink": "https://www.foundit.in/job/ai-ml-engineer-talent-500-by-ansr-bengaluru-bangalore-70427033",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Junior DevOps Engineer (2-3 yrs)",
-   "company": "Expleo",
-   "location": "Pune",
-   "roleType": "On-site",
-   "category": "DevOps and cloud",
-   "applyLink": "https://hirastra.com/jobs/expleo-junior-devops-engineer",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Junior DevOps Engineer (2-4 yrs)",
-   "company": "Miratech",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "DevOps and cloud",
-   "applyLink": "https://www.foundit.in/job/junior-devops-engineer-miratech-bengaluru-bangalore-70369260",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "DevOps Engineer (2-4 yrs)",
-   "company": "TDK",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "DevOps and cloud",
-   "applyLink": "https://www.foundit.in/job/devops-engineer-tdk-bengaluru-bangalore-70260736",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "QA Automation Engineer (2-6 yrs)",
-   "company": "Kensium",
-   "location": "Hyderabad",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://jobsfrontrunner.com/jobs/kensium-qa-automation-engineer-1t2m5",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Custom Software Engineer - Playwright Test Automation (2-5 yrs)",
-   "company": "Accenture",
-   "location": "Hyderabad",
-   "roleType": "Unspecified",
-   "category": "QA and testing",
-   "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5957604-S2081300_en",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "Quality Engineer (2-5 yrs)",
-   "company": "Accenture",
-   "location": "Pune",
-   "roleType": "Unspecified",
-   "category": "QA and testing",
-   "applyLink": "https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5987816-S2080112_en",
-   "datePosted": "2026-12-26",
-   "walkIn": false,
-   "fresher": false
-  },
-  {
-   "title": "QA Engineer (Fresher)",
-   "company": "Foundit",
-   "location": "Bengaluru",
-   "roleType": "Unspecified",
-   "category": "QA and testing",
-   "applyLink": "https://www.foundit.in/job/qa-engineer-foundit-bengaluru-bangalore-70435017",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "QA Engineer / SDET (Fresher)",
-   "company": "Cognizant",
-   "location": "Chennai",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://jobsfrontrunner.com/jobs/cognizant-qa-engineer-sdet-1j4oz",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Full Stack Developer (Fresher)",
-   "company": "FirstHyre AI",
-   "location": "Hyderabad",
-   "roleType": "Unspecified",
-   "category": "Software",
-   "applyLink": "https://www.collective.work/jobs/en/full-stack-developerfresher-cmxyb7votny9e01jj19ygaks0-gbx2",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
-  },
-  {
-   "title": "Software Tester - Manual & Automation (Fresher)",
-   "company": "Go Digital Technology Consulting",
-   "location": "Mumbai",
-   "roleType": "On-site",
-   "category": "QA and testing",
-   "applyLink": "https://upnxtwork.in/jobs/software-tester-manual-automation-at-go-digital-technology-consulting-10e5d150-c2c7-409e-9cfd-d0539b7188b4",
-   "datePosted": "2026-12-25",
-   "walkIn": false,
-   "fresher": true
   }
  ]
 }
