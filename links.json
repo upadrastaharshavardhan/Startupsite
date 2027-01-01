@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "picks": [
-  {
-   "title": "Software Engineer (Fresher 2025/2026 batch)",
-   "company": "Vinsol",
-   "location": "Remote",
-   "track": "fresher",
-   "deadline": "No last date stated",
-   "applyLink": "https://vinsol.zohorecruit.in/jobs/Careers/205403000000369057"
-  },
-  {
-   "title": "QA Automation Engineer (2-6 yrs)",
-   "company": "Kensium",
-   "location": "Hyderabad",
-   "track": "experienced",
-   "deadline": "No last date stated",
-   "applyLink": "https://jobsfrontrunner.com/jobs/kensium-qa-automation-engineer-1t2m5"
-  },
   {
    "title": "T&T Automation Testing - Associate Analyst",
    "company": "Deloitte India",
@@ -32,6 +16,22 @@
    "track": "experienced",
    "deadline": "No last date stated",
    "applyLink": "https://www.foundit.in/job/devops-engineer-tdk-bengaluru-bangalore-70260736"
+  },
+  {
+   "title": "Associate Data Engineer (up to 2 yrs)",
+   "company": "Brillio",
+   "location": "Bengaluru",
+   "track": "fresher",
+   "deadline": "No last date stated",
+   "applyLink": "https://builtin.com/job/associate-data-engineer-r01575048/13899995"
+  },
+  {
+   "title": "Site Reliability Engineer - AWS (1-4 yrs)",
+   "company": "PhonePe",
+   "location": "Bengaluru",
+   "track": "experienced",
+   "deadline": "No last date stated",
+   "applyLink": "https://jobs.smartrecruiters.com/phonepelimited/1000000000008138"
   }
  ]
 }
