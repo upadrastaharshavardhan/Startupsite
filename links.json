@@ -1,37 +1,37 @@
 {
- "updated": "2027-01-01",
- "picks": [
-  {
-   "title": "T&T Automation Testing - Associate Analyst",
-   "company": "Deloitte India",
-   "location": "Bengaluru",
-   "track": "fresher",
-   "deadline": "No last date stated",
-   "applyLink": "https://jobsfrontrunner.com/jobs/deloitte-india-sap-and-analytics-t-t-automation-testing-associate-analyst-quality-bengaluru-engineering-1xd4y"
-  },
-  {
-   "title": "DevOps Engineer (2-4 yrs)",
-   "company": "TDK",
-   "location": "Bengaluru",
-   "track": "experienced",
-   "deadline": "No last date stated",
-   "applyLink": "https://www.foundit.in/job/devops-engineer-tdk-bengaluru-bangalore-70260736"
-  },
-  {
-   "title": "Associate Data Engineer (up to 2 yrs)",
-   "company": "Brillio",
-   "location": "Bengaluru",
-   "track": "fresher",
-   "deadline": "No last date stated",
-   "applyLink": "https://builtin.com/job/associate-data-engineer-r01575048/13899995"
-  },
-  {
-   "title": "Site Reliability Engineer - AWS (1-4 yrs)",
-   "company": "PhonePe",
-   "location": "Bengaluru",
-   "track": "experienced",
-   "deadline": "No last date stated",
-   "applyLink": "https://jobs.smartrecruiters.com/phonepelimited/1000000000008138"
-  }
- ]
+  "updated": "2027-01-02",
+  "picks": [
+    {
+      "title": "QA DevOps Intern",
+      "company": "Intangles",
+      "location": "Visakhapatnam",
+      "track": "fresher",
+      "deadline": "Applications close 15 Jan 2027",
+      "applyLink": "https://jobsfrontrunner.com/jobs/intangles-qa-devops-intern-1s9sm"
+    },
+    {
+      "title": "Site Reliability Engineer - AWS (1-4 yrs)",
+      "company": "PhonePe",
+      "location": "Bengaluru",
+      "track": "experienced",
+      "deadline": "No last date stated",
+      "applyLink": "https://jobs.smartrecruiters.com/phonepelimited/1000000000008138"
+    },
+    {
+      "title": "Associate Data Engineer (up to 2 yrs)",
+      "company": "Brillio",
+      "location": "Bengaluru",
+      "track": "fresher",
+      "deadline": "No last date stated",
+      "applyLink": "https://builtin.com/job/associate-data-engineer-r01575048/13899995"
+    },
+    {
+      "title": "AI/ML Engineer (2-3 yrs)",
+      "company": "Solvative",
+      "location": "Remote (India)",
+      "track": "experienced",
+      "deadline": "No last date stated",
+      "applyLink": "https://jobs.sitepoint.com/solvative/aiml-engineer-7885442/"
+    }
+  ]
 }
